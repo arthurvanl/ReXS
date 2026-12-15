@@ -91,8 +91,10 @@ const OP_BRANCH: u16 = 249;
 const OP_BRANCH_CONDITIONAL: u16 = 250;
 const OP_RETURN: u16 = 253;
 const OP_GROUP_NON_UNIFORM_BALLOT: u16 = 339;
-const OP_GROUP_NON_UNIFORM_QUAD_BROADCAST: u16 = 364;
-const OP_GROUP_NON_UNIFORM_QUAD_SWAP: u16 = 365;
+// Spec: https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html#OpGroupNonUniformQuadBroadcast (opcode 365)
+const OP_GROUP_NON_UNIFORM_QUAD_BROADCAST: u16 = 365;
+// Spec: https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html#OpGroupNonUniformQuadSwap (opcode 366)
+const OP_GROUP_NON_UNIFORM_QUAD_SWAP: u16 = 366;
 
 // SPV_KHR_ray_query opcodes
 // Spec: https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html
